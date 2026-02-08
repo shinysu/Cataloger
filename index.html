@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Cataloger</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="app-shell">
+        <header class="app-header">
+            <h1>Cataloger</h1>
+            <p class="subtitle">Create your book catalog</p>
+        </header>
+
+        <div class="container">
+
+            <!-- Search & Results -->
+            <div class="panel">
+                <div class="search-box">
+                    <input id="searchInput" placeholder="Enter book name" />
+                    <button class="primary" id="searchBtn">Search</button>
+                    <button class="secondary" id="clearBtn">Clear</button>
+                </div>
+
+                <div id="status" class="muted"></div>
+                <div id="results"></div>
+            </div>
+
+            <!-- Catalog -->
+            <div class="panel">
+                <strong>Catalog</strong>
+                <div id="catalogCount" class="muted">0 books</div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th class="right">Remove</th>
+                        </tr>
+                    </thead>
+                    <tbody id="catalogTable"></tbody>
+                </table>
+
+                <div class="footer">
+                    <button class="secondary" id="downloadBtn">Download CSV</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
